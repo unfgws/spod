@@ -1,11 +1,11 @@
 # Asset credits
 
-These files are included to preserve the appearance of the original sPod player on Misfit:
+sPod uses these GIF decorations, carried over from the original Misfit player:
 
 - `pink-kitty-sparkle.gif`
 - `avatar-frame.gif`
 - `player-decoration.gif`
 
-They were copied from the existing Addme/Misfit project. Their original authorship and separate reuse terms have not been verified here. They are included as part of this extraction so the player keeps its existing appearance; do not assume the Apache 2.0 licence for the source code automatically covers these GIFs.
+I downloaded them from random places on the internet. I didn't make them, don't own them, and don't know their original creators. The Apache 2.0 licence for the code does not cover these GIFs.
 
-If you know the original source or rights holder for any of these files, please add the appropriate credit and licence information before redistributing them separately.
+If you know who made any of them, let me know so I can add credit.

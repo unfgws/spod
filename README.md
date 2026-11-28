@@ -68,6 +68,8 @@ The player reads its catalogue and playback information from the JSON files in `
 
 These files are my current Misfit library, not placeholder data. Replace them with your own catalogue and mappings when setting up your copy. Keep the expected JSON structure; the player uses those fields to build its menus and playback sources.
 
+Using your own opening track? Also change `defaultTrackId` in `src/controller.js` and the "Loading Paheli…" message in `src/spod.js`.
+
 The current opening track is loaded first. Choosing **View my full library** loads the complete catalogue.
 
 ## Project layout
