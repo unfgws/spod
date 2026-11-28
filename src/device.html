@@ -1,0 +1,70 @@
+<section class="ipod-device" data-ipod tabindex="0" aria-label="Interactive sPod menu. Use the wheel or arrow keys to move, center to select, and Menu to go back.">
+  <div class="ipod-device__bezel">
+    <img class="ipod-device__pink-sticker" src="./assets/pink-kitty-sparkle.gif" alt="" aria-hidden="true" />
+    <div class="ipod-screen" data-ipod-screen aria-label="sPod screen">
+      <div class="ipod-screen__status"><span>sPod</span><span class="ipod-screen__battery" aria-label="Battery full"><i></i></span></div>
+      <h2 class="ipod-screen__title" data-screen-title>sPod</h2>
+      <ul class="ipod-screen__list" data-screen-list aria-label="Menu items">
+        <li class="ipod-screen__row" data-selected="true" aria-current="true"><span>Music</span><span class="ipod-screen__arrow" aria-hidden="true">›</span></li>
+      </ul>
+      <p class="ipod-screen__detail" data-screen-detail hidden></p>
+      <a class="ipod-screen__lastfm" data-lastfm-link hidden target="_blank" rel="noopener noreferrer">Last.fm</a>
+      <section class="ipod-now-playing" data-now-playing-view hidden aria-label="Now Playing">
+        <div class="ipod-now-playing__status">
+          <span data-now-playing-source class="ipod-playback__badge"></span>
+          <span data-now-playing-state role="status">Ready</span>
+        </div>
+        <p class="ipod-now-playing__availability" data-youtube-availability></p>
+        <div class="ipod-now-playing__actions">
+          <button type="button" data-now-playing-play-pause aria-label="Play">▶ Play</button>
+          <button type="button" data-show-video>Video</button>
+        </div>
+        <a class="ipod-now-playing__youtube-link" data-open-youtube hidden target="_blank" rel="noopener noreferrer">Open on YouTube</a>
+      </section>
+      <section class="ipod-playback" data-playback-view hidden aria-label="YouTube video">
+        <div class="ipod-playback__topline">
+          <span data-source-badge class="ipod-playback__badge"></span>
+          <span class="ipod-playback__topline-actions">
+            <button class="ipod-playback__crop-toggle" type="button" data-video-crop aria-pressed="false" aria-label="Crop video to fill the LCD" hidden>
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path data-crop-icon="expand" d="M8 3H3v5M16 3h5v5M21 16v5h-5M8 21H3v-5" />
+                <path data-crop-icon="collapse" d="M4 8h4V4M16 4v4h4M20 16h-4v4M8 20v-4H4" />
+              </svg>
+            </button>
+            <span data-playback-status role="status">Ready</span>
+          </span>
+        </div>
+        <div class="ipod-playback__body">
+          <div class="ipod-playback__video-frame">
+            <div class="ipod-playback__video" data-player-host aria-label="YouTube video player"></div>
+          </div>
+          <div class="ipod-playback__info">
+            <p class="ipod-playback__track" data-playback-track></p>
+            <div class="ipod-playback__time"><span data-elapsed>0:00</span><span data-remaining>−0:00</span></div>
+            <input class="ipod-playback__seek" data-seek type="range" min="0" max="0" value="0" step="0.1" aria-label="Seek through track" disabled>
+          </div>
+        </div>
+        <div class="ipod-playback__controls">
+          <button type="button" data-play-pause aria-label="Play">▶</button>
+          <label>VOL <input data-volume type="range" min="0" max="100" value="75" aria-label="Volume"></label>
+          <button type="button" data-show-now-playing>Now Playing</button>
+        </div>
+        <p class="ipod-playback__error" data-player-error role="alert" aria-live="polite" hidden></p>
+        <a class="ipod-now-playing__youtube-link" data-video-error-link hidden target="_blank" rel="noopener noreferrer">Open on YouTube</a>
+        <details class="ipod-playback__diagnostics" data-player-diagnostics hidden>
+          <summary data-diagnostics-summary>Playback diagnostics</summary>
+          <pre data-diagnostics-body></pre>
+        </details>
+      </section>
+      <p class="ipod-sr-only" data-screen-announcement aria-live="polite">sPod, Music, 1 of 1</p>
+    </div>
+    <div class="ipod-wheel" data-ipod-wheel role="group" aria-label="Click wheel. Drag around the ring to move through menu items.">
+      <span class="ipod-wheel__label ipod-wheel__label--menu" aria-hidden="true">MENU</span>
+      <button class="ipod-wheel__side ipod-wheel__side--previous" type="button" data-ipod-previous aria-label="Previous track" disabled>‹‹</button>
+      <button class="ipod-wheel__side ipod-wheel__side--next" type="button" data-ipod-next aria-label="Next track" disabled>››</button>
+      <button class="ipod-wheel__center" type="button" data-ipod-select aria-label="Select highlighted menu item"></button>
+      <button class="ipod-wheel__menu-hit" type="button" data-ipod-menu aria-label="Menu, go back"></button>
+    </div>
+  </div>
+  <script type="application/json" data-ipod-menu-data></script>
+</section>

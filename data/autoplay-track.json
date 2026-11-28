@@ -1,0 +1,40 @@
+{
+  "track": {
+    "id": "track-e67a1a4e41b6f2fec9e3",
+    "path": "Artists/Advait/Albums/Paheli./Paheli. - Advait, Aryann Shabin, Mayavi Rox, Sarkar.flac",
+    "directoryPath": "Artists/Advait/Albums/Paheli.",
+    "filename": "Paheli. - Advait, Aryann Shabin, Mayavi Rox, Sarkar.flac",
+    "format": "FLAC",
+    "metadata": {
+      "title": "Paheli.",
+      "artist": "Advait, Aryann Shabin, Mayavi Rox, ‎Sarkar",
+      "album_artist": "Advait",
+      "album": "Paheli.",
+      "track_number": "1/1",
+      "disc_number": "1/1",
+      "date": "2026-02-27",
+      "genre": "Pop",
+      "isrc": "INN2I2611275"
+    },
+    "durationSeconds": 236.8,
+    "sizeBytes": 22808527,
+    "lyricsPath": "Artists/Advait/Albums/Paheli./Paheli. - Advait, Aryann Shabin, Mayavi Rox, Sarkar.lrc"
+  },
+  "lyricClassifications": {
+    "byLyricsPath": {
+      "Artists/Advait/Albums/Paheli./Paheli. - Advait, Aryann Shabin, Mayavi Rox, Sarkar.lrc": "lrc"
+    }
+  },
+  "playbackSource": {
+    "catalogueTrackId": "track-e67a1a4e41b6f2fec9e3",
+    "videoId": "cEAAbk0tR2M",
+    "videoUrl": "https://www.youtube.com/watch?v=cEAAbk0tR2M",
+    "lastfmUrl": "https://www.last.fm/music/Advait/_/Paheli.",
+    "source": "verified-selection",
+    "uncertainty": null,
+    "selectionMethod": "verified-selection",
+    "candidateTitle": "Paheli🥀(Lyrics) by Advait, Aryann Shabin, Mayavi, Sameeksha Sarkar💌 | Hindi Lofi Pop",
+    "candidateChannel": "Advait",
+    "durationSeconds": 238
+  }
+}
