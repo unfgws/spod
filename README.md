@@ -4,6 +4,11 @@ sPod started as for display of my music library (offline) [Misfit](https://addme
 
 I'm pulling it out of Misfit so it can be an independent page of its own and organised if someone wanna use it with their content onand one same path they can..
 
+<p align="center">
+  <img src="./assets/screenshots/spod-pink.jpg" alt="sPod in its pink appearance on a phone" width="30%">
+  <img src="./assets/screenshots/spod-library.jpg" alt="Close-up of the artist list on sPod" width="66%">
+</p>
+
 ## What it does
 
 - Navigate the library with the click wheel, touch gestures or keyboard.
