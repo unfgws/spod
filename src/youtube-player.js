@@ -116,10 +116,17 @@ export async function createYouTubePlayer({
         ready = true;
         const iframe = event.target.getIframe?.();
         if (iframe) {
+          // The fullscreen control is only exposed when the iframe explicitly
+          // grants fullscreen capability. Set both the legacy boolean attribute
+          // and the Permissions Policy feature for stricter mobile browsers.
           iframe.allowFullscreen = true;
+          iframe.setAttribute('allowfullscreen', '');
+          iframe.setAttribute('webkitallowfullscreen', '');
+          iframe.setAttribute('mozallowfullscreen', '');
           const allowedFeatures = new Set((iframe.getAttribute('allow') ?? '').split(';').map((feature) => feature.trim()).filter(Boolean));
           allowedFeatures.add('autoplay');
           allowedFeatures.add('fullscreen');
+          allowedFeatures.add('picture-in-picture');
           iframe.setAttribute('allow', [...allowedFeatures].join('; '));
         }
         try { event.target.setVolume?.(pendingVolume); } catch { /* Keep default volume if unavailable. */ }
