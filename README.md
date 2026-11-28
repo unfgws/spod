@@ -15,7 +15,7 @@ I'm pulling it out of Misfit so it can be an independent page of its own and org
 
 The pink appearance is selected on a fresh visit. Your selection is saved in the browser.
 
-##Planned for future
+## Planned for future
  i have tonns of ideas but bs exams won't lemme do anything. anyways here are some;
 
  Develop it to fully fetch for any music on youtube.
