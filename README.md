@@ -1,10 +1,8 @@
 # sPod
 
-sPod started as the music player on [Misfit](https://addme-saurb.pages.dev/misfit/), a page on my site. I wanted something that felt a bit more like using an old iPod than browsing another music list, so I built one around the click wheel.
+sPod started as for display of my music library (offline) [Misfit](https://addme-saurb.pages.dev/misfit/), a page on my site,coz putting it as whole player website didn't make sense, so I just umatched my archives metadata to youtube and made this..  .
 
-I'm pulling it out of Misfit so it can live on its own, and so other people can use it on their own sites.
-
-The player here is the same one from Misfit, including its three appearances, the little decorations on the pink one, the opening track and the full music library. The code has been adjusted so it no longer expects Addme's folder structure or Astro page to be around.
+I'm pulling it out of Misfit so it can be an independent page of its own and organised if someone wanna use it with their content onand one same path they can..
 
 ## What it does
 
@@ -17,6 +15,13 @@ The player here is the same one from Misfit, including its three appearances, th
 
 The pink appearance is selected on a fresh visit. Your selection is saved in the browser.
 
+##Planned for future
+ i have tonns of ideas but bs exams won't lemme do anything. anyways here are some;
+
+ Develop it to fully fetch for any music on youtube.
+ add connector to play from various sources.
+ More themes - yeah Symfonium was actual goal btw at one point.
+ 
 ## Run it locally
 
 sPod is plain HTML, CSS and JavaScript. There is no build step or package installation.
@@ -77,6 +82,6 @@ The current opening track is loaded first. Choosing **View my full library** loa
 
 The player code is released under the Apache License 2.0. See [LICENSE](./LICENSE) and [NOTICE](./NOTICE).
 
-The GIF decorations were carried over from the original Misfit version. Their separate asset-credit note is in [ASSET-CREDITS.md](./ASSET-CREDITS.md); the code licence should not be taken as a claim that every third-party asset has the same licence.
+The GIF decorations were carried over from the original Misfit version and well are randomly taken from internet so gifs aren't something I own copyright for.. Their separate asset-credit note is in [ASSET-CREDITS.md](./ASSET-CREDITS.md); the code licence should not be taken as a claim that every third-party asset has the same licence.
 
 If you build on sPod, keep the licence and copyright notices with the files you redistribute. I'd also appreciate a mention and a link back to this repository.
