@@ -110,7 +110,7 @@
 .music-ipod-page__links { font-size: .7rem; }
 .music-ipod-page__links a { color: var(--music-muted); text-underline-offset: .2em; }
 .ipod-sr-only { clip: rect(0, 0, 0, 0); clip-path: inset(50%); height: 1px; overflow: hidden; position: absolute; white-space: nowrap; width: 1px; }
-@media (max-width: 25rem) { .ipod-device { padding: .35rem; width: min(100%, 21rem); } .ipod-device__bezel { border-radius: 1.6rem; } .ipod-screen { flex-basis: 57%; } .ipod-wheel { width: 62%; margin-bottom: 1.5%; } .ipod-playback__track { font-size: .58rem; } }
+@media (max-width: 25rem) { .ipod-device { padding: .5rem; width: min(100%, 25rem); } .ipod-device__bezel { border-radius: 1.6rem; } .ipod-screen { flex-basis: 68%; margin-bottom: clamp(12px, 4vw, 18px); } .ipod-wheel { width: 62%; margin-bottom: 1.5%; } .ipod-playback__track { font-size: .58rem; } }
 @media (prefers-reduced-motion: reduce) { .ipod-device *, .ipod-device *::before, .ipod-device *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; } }
 .ipod-device[data-appearance="dark"] { --ipod-body: #282b29; --ipod-edge: #111311; --ipod-shadow: #000; }
 .ipod-device[data-appearance="dark"] .ipod-device__bezel { background: linear-gradient(112deg, #414542 0%, var(--ipod-body) 38%, #1a1c1a 100%); border-color: var(--ipod-edge); box-shadow: 0 1px 0 #ffffff18 inset, 0 2px 6px #0005, 0 1.25rem 2.6rem -1.4rem #000; }
