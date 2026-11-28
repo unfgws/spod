@@ -1,0 +1,690 @@
+{
+  "schemaVersion": 1,
+  "description": "User-authorized selections for uncertain YouTube candidate sets. Provisional entries use the first search result and remain marked uncertain; verified entries record an explicit user-selected video.",
+  "selections": {
+    "track-284a1ea6e0835ec3a0b0": {
+      "videoId": "hVCYwwFwGEE",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-e67a1a4e41b6f2fec9e3": {
+      "videoId": "cEAAbk0tR2M",
+      "status": "verified",
+      "verified": true,
+      "selectionMethod": "user-supplied-video-url"
+    },
+    "track-6015dca1b43528dd6a64": {
+      "videoId": "hFiG67hrqwo",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-26de9253f329bf60c71e": {
+      "videoId": "jgC-tDcTWmE",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-09b2d919ea6329e77383": {
+      "videoId": "NFsEqOBG51M",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-965b530c3dac093d9321": {
+      "videoId": "vzY66RfNLi8",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-6ba818d23627e979542a": {
+      "videoId": "XDmM114BDog",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-f2806529a2f165d15472": {
+      "videoId": "xO3sTaCsJAI",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-def4c2a6f9a2534c62c2": {
+      "videoId": "UgQKEfmo0Cw",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-0fa23b7b736bbcacc970": {
+      "videoId": "J2y4rJFsHSg",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-9bd44370b56d5c158072": {
+      "videoId": "yCfR9bijQ5c",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-31166b990b99f73ccc4b": {
+      "videoId": "LOi2MFAOTEQ",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-9f879e325e8847f3039c": {
+      "videoId": "4jkYZMnDTEE",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-cd642316f44a3ed00d7f": {
+      "videoId": "4OC8juNFtWQ",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-209134388ce394afbd80": {
+      "videoId": "AZNwQuklrok",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-a8e69f572ac1061be728": {
+      "videoId": "N-LePPehNHg",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-0339d5fc33cc6866d11e": {
+      "videoId": "cIAGtNSTmSw",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-9445d0d3ab01f7467113": {
+      "videoId": "W6sVXK9o0Ys",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-6b2725bd86a060819741": {
+      "videoId": "Yt34nx75v94",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-37ac74e7b6606ec93a17": {
+      "videoId": "P-dC3cds7sA",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-1a524934c3b2d524523b": {
+      "videoId": "bC8mKfTqego",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-66d22f10cfd0a5cbd25b": {
+      "videoId": "IXF26oCxiX8",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-27a2e248e3de313a1ac3": {
+      "videoId": "MW5lVZIKYCE",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-8531a0e5c18efabe5f49": {
+      "videoId": "yMSSIcp-CgM",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-3231a340593acf9829db": {
+      "videoId": "KSGHCXNgLnA",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-a5b7f632227cdd7d674b": {
+      "videoId": "yJYTtkaVdtw",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-c58e1f4eae3ca77df0dd": {
+      "videoId": "E7ergOnpO1Q",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-2cc9820f6059341baf81": {
+      "videoId": "wzN4pApVUoo",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-9f6c07b6356785e3e02f": {
+      "videoId": "aUnAmrAGU10",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-106200c1bd5bd36c487d": {
+      "videoId": "K6QjQeKfmUs",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-1c7e920c33f7dca8577f": {
+      "videoId": "xY94rr63u3s",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-ba4ba82a852d22a03ae5": {
+      "videoId": "Byo3L3l6oIM",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-7d3984123f678e393688": {
+      "videoId": "y6dncddNRzI",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-3f44fb90029724a7b2ba": {
+      "videoId": "0-LsaHNR6No",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-7ddb3b06202000bc8a5f": {
+      "videoId": "kKljXVVkgS4",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-90d3a9d3bbc45f0dad72": {
+      "videoId": "3ThYvH2Dmjg",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-a1e8d8e09327621fef9d": {
+      "videoId": "Pme-E9fOnIE",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-d1563561e5ac3fb57f15": {
+      "videoId": "uEaqGa_hGoY",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-58f8003189f78a58bde3": {
+      "videoId": "bgfX5gt9ALM",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-c758e710d751c0d26987": {
+      "videoId": "z6pNn_Fxze4",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-33e343a1f82965416a98": {
+      "videoId": "_CVxGDf76OA",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-2521e1cca2744fb03b75": {
+      "videoId": "Tkrzg8TVoqM",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-e1ddfc21404f82858985": {
+      "videoId": "0ejpnS4btVw",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-85a642fee7795a68bfc1": {
+      "videoId": "B8I7NirhUxk",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-c8d736aa68a95d292e09": {
+      "videoId": "RSuerG8NMFo",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-27e04a90857bd673dc4b": {
+      "videoId": "_sydh750L40",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-f4bff776bf0ea9ba32f3": {
+      "videoId": "vXrpFxHfppI",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-45ddc7fb4dca1761bdb0": {
+      "videoId": "PdWzEaT80ZM",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-f8ac2cb9bb8d546e59d9": {
+      "videoId": "UlKrH07au6E",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-64e692dfa0287f0e7f2d": {
+      "videoId": "CobgIjchOEs",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-d3e3749a08cc8e33c2d1": {
+      "videoId": "keHyUhKELWg",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-3a08481479ce8e0ec9d7": {
+      "videoId": "p_0DVw66mI8",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-6f346655216f74cc4d89": {
+      "videoId": "lSQiYyKrrQ8",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-ff95bc17d68e84ebecca": {
+      "videoId": "dHDkRGoMv5U",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-988973ecf0c5be377042": {
+      "videoId": "tBBvc-4Lyac",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-5a6856ec5ca5dac02708": {
+      "videoId": "IQWFS_IKV_Y",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-bdaefd808db4d8437140": {
+      "videoId": "mlY401ew1CA",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-d76fc24ef873662c05d0": {
+      "videoId": "55-MdV7w4WM",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-d4e007f91b16da4763b5": {
+      "videoId": "UJO3KCu8rAU",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-d1e579f54956f000d394": {
+      "videoId": "fZ4kURbpN50",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-4b926280b06f6c4a3a02": {
+      "videoId": "vaYYgkubWdk",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-19aa11b731920387c7fc": {
+      "videoId": "397FhNT4Ac4",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-fb1f3c225aa7bfe2c14d": {
+      "videoId": "o0grzZvL_eQ",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-9e7b4bb5849a6ebf60b7": {
+      "videoId": "ADVYgE2V1TE",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-9ea3db10a9579f564e23": {
+      "videoId": "s7jpMydVNZc",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-19f28f57207f41710583": {
+      "videoId": "YPJ2Pz1WA1A",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-29f0cfda51e7da2d4035": {
+      "videoId": "XV--2ysknlk",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-6455b148cd2452a1d095": {
+      "videoId": "LlwHphMhUOo",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-fef772871435ccf03000": {
+      "videoId": "7bxHOoJ7mz0",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-ff474d20c3d7b9f10d77": {
+      "videoId": "xLu_r5FWAIo",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-b135b837b7138a13a1ff": {
+      "videoId": "riimzCA89bA",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-deaeecae947d07609065": {
+      "videoId": "uh0rqCMRPOs",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-d7910015ec3ceb3b8d50": {
+      "videoId": "ar5hpVZmGfw",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-00f8d6b69e3b49091fa3": {
+      "videoId": "Tvs-Qf9qBKo",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-3680b40759d0be5c92bd": {
+      "videoId": "BBBuBCr6zgk",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-274b4d6c8d837c2a25b2": {
+      "videoId": "EcehJINTkwE",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-486b800f1eff7955bcbf": {
+      "videoId": "B_DkrrjLcgI",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-2c9d4d78ecd586115e3e": {
+      "videoId": "2LZ6BbFSNIQ",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-0674e304f1aff01f4bd0": {
+      "videoId": "TqvQhCE20-k",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-bb5af46f0ec2cc9d053f": {
+      "videoId": "aOOZgIhVIKg",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-5878902c8db29e3dd76f": {
+      "videoId": "imaDr8QausY",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-5356b58ba028ea77cc25": {
+      "videoId": "WGlu7qJCOIk",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-0590317878d54e3ce73f": {
+      "videoId": "5cbBAv6Qqig",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-a2e07ca0abeb56e0b270": {
+      "videoId": "XQBYFrNKwhQ",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-b82c2cdd6a7133521c18": {
+      "videoId": "Wh9QTS1B6VI",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-ecdf5756dcc30d56ca65": {
+      "videoId": "L9XS7BMo07k",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-988158ca4426a477eb67": {
+      "videoId": "7w9EzN2IF08",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-00a7e73e88c80213967a": {
+      "videoId": "HdVwq28T7wQ",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-889d6ec6a8c40f037b01": {
+      "videoId": "WK_PlcL8Tzo",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-af82b1e5da53928d3232": {
+      "videoId": "15Mvh3JgSs0",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-4a0e1d7dcb425bfd5f5e": {
+      "videoId": "jTdu8Dv8s1c",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-81f52ef66c369cff3ba2": {
+      "videoId": "rDIxpANZdvY",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-730c315f026ef15cf36d": {
+      "videoId": "yK2Sejb4hdg",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-400204c1be2fed227fc6": {
+      "videoId": "WiONUl3B9po",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-0b03b8f524fd916c377e": {
+      "videoId": "vD8nPGrZFnY",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-3f7ad762689c4c858ced": {
+      "videoId": "hoPJZ4UMm7E",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-af53e02e261bb8f7fd8a": {
+      "videoId": "_3TrUW-o2ns",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-8b495805beed76ef5275": {
+      "videoId": "ipvpoJZT6uY",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-38f97ec5612481939ffa": {
+      "videoId": "Xy1Pzu1yZGg",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-616ec729722630f84aa5": {
+      "videoId": "Y1i93bNyYs0",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-a39bda3a08da9c4d18cd": {
+      "videoId": "8Zeyej5bfZE",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-3619283ff179dbc6bc6d": {
+      "videoId": "wxxGXGzajF0",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-96ae33ea95a0edc2cb98": {
+      "videoId": "VowJFIBjJz0",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-4f46600ebc65cb9459e3": {
+      "videoId": "V40dPPFqZgg",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-6747580c3b4d2fdd4f06": {
+      "videoId": "3r_CPMi7o9c",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-0cd9c7828ef06d3fdaf3": {
+      "videoId": "XrXdxYm6ntk",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-fd76d0bd780725f6743c": {
+      "videoId": "uwahkGCas-c",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-1533db809e692f151035": {
+      "videoId": "fmlsako3Jr8",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-6e943c9e168ebc367b5f": {
+      "videoId": "KLPg6dQOQH8",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-58db4c9059d1f8b206e6": {
+      "videoId": "3jKYg3oMlog",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-97d902591ceb83ca2a96": {
+      "videoId": "_q2tcUGCRGI",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-f539bc6a279af2b871d0": {
+      "videoId": "yrjDEU9F1bw",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-55bf387e9de059aad2d0": {
+      "videoId": "7w1amjfbedA",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    },
+    "track-9f90b602a5846c4b3c88": {
+      "videoId": "YyxF97uZTko",
+      "status": "provisional",
+      "userAuthorized": true,
+      "selectionMethod": "first-listed-search-candidate"
+    }
+  }
+}
