@@ -29,3 +29,9 @@ body[data-spod-appearance="light"] .wordmark span { color: #292b2a; }
 .site-footer { display: flex; width: min(100%, 760px); justify-content: space-between; padding-top: 26px; color: #777b82; font-size: .75rem; }
 .site-footer a { color: #b8bbc2; text-decoration: none; }
 .site-footer a:hover { color: #f5dce6; }
+
+@media (max-width: 600px) and (orientation: portrait) {
+  .site-shell { padding: 10px 14px 10px; }
+  .site-header { margin-bottom: 8px; }
+  .player-stage { justify-content: flex-start; }
+}
