@@ -103,6 +103,13 @@ export function mountIpod(root = document.querySelector('[data-ipod]'), { onLoad
   const applyAppearance = () => {
     root.dataset.appearance = appearance;
     root.ownerDocument.body.dataset.spodAppearance = appearance;
+    const wordmark = root.ownerDocument.querySelector('.wordmark');
+    const wordmarkColor = appearance === 'dark' ? '#ededed' : appearance === 'light' ? '#292b2a' : '#f5dce6';
+    if (wordmark) {
+      wordmark.style.color = wordmarkColor;
+      const punctuation = wordmark.querySelector('span');
+      if (punctuation) punctuation.style.color = appearance === 'pink' ? '#d77ca2' : wordmarkColor;
+    }
     const themeColor = root.ownerDocument.querySelector('meta[name="theme-color"]');
     if (themeColor) themeColor.content = appearance === 'pink' ? '#f5dce6' : appearance === 'dark' ? '#08090c' : appearance === 'light' ? '#050505' : '#f7f7f5';
   };
