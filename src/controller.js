@@ -104,7 +104,7 @@ export function mountIpod(root = document.querySelector('[data-ipod]'), { onLoad
     root.dataset.appearance = appearance;
     root.ownerDocument.body.dataset.spodAppearance = appearance;
     const wordmark = root.ownerDocument.querySelector('.wordmark');
-    const wordmarkColor = appearance === 'dark' ? '#ededed' : appearance === 'light' ? '#292b2a' : '#f5dce6';
+    const wordmarkColor = appearance === 'pink' ? '#f5dce6' : '#ededed';
     if (wordmark) {
       wordmark.style.color = wordmarkColor;
       const punctuation = wordmark.querySelector('span');
