@@ -29,6 +29,19 @@
 .ipod-screen__arrow { font-family: Arial, sans-serif; font-size: 1.15em; line-height: .8; padding-left: .5rem; }
 .ipod-screen__detail { flex: 1 1 auto; font-size: .76rem; line-height: 1.4; margin: 0; max-height: 100%; min-height: 0; overflow: auto; padding: .42rem .2rem; white-space: pre-line; }
 .ipod-screen__detail[data-kind="notice"] { background: #ffffff24; border: 1px solid currentColor; box-shadow: inset 1px 1px 0 #ffffff55; font-size: .67rem; line-height: 1.5; margin: .3rem .05rem; padding: .42rem; }
+.ipod-screen__detail[data-kind="doc"] { font-size: .68rem; line-height: 1.5; overflow-wrap: anywhere; overscroll-behavior: contain; }
+.spod-doc__block { display: block; margin: 0 0 .72em; white-space: pre-line; }
+.spod-doc__heading { font-weight: 700; line-height: 1.3; }
+.spod-doc__heading--1 { font-size: 1.35em; }
+.spod-doc__heading--2 { border-bottom: 1px solid currentColor; font-size: 1.15em; padding-bottom: .15em; }
+.spod-doc__item { margin-bottom: .3em; padding-left: .8em; text-indent: -.8em; }
+.spod-doc__code { border: 1px solid currentColor; font-family: ui-monospace, monospace; font-size: .9em; padding: .35em; white-space: pre-wrap; }
+.spod-doc__row { border-left: 2px solid currentColor; padding-left: .5em; }
+.spod-doc__row > .spod-doc__block { margin: 0; opacity: .8; }
+.spod-doc__row code { font-weight: 700; }
+.spod-doc__link { color: inherit; text-decoration: underline; }
+.spod-doc__image { color: inherit; display: block; margin: .35em 0; white-space: normal; }
+.spod-doc__image img { display: block; height: auto; margin: 0 auto; max-height: 14rem; max-width: 100%; }
 .ipod-screen__notice-title { border-bottom: 1px solid currentColor; display: block; flex: 0 0 auto; margin-bottom: .32rem; padding-bottom: .22rem; text-align: center; }
 .ipod-screen__notice-copy { display: block; flex: 0 0 auto; white-space: pre-line; }
 .ipod-screen__notice-paragraph { display: block; margin: 0 0 .72em; white-space: pre-line; }

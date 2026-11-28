@@ -1,5 +1,5 @@
-import { backIpod, canStepIpodDetail, createIpodState, currentIpodFrame, enterIpodSelection, moveIpodSelection, stepIpodDetail } from './ipod-state.js?v=info-notices-2';
-import { renderIpodScreen } from './screen.js?v=info-notices-2';
+import { backIpod, canStepIpodDetail, createIpodState, currentIpodFrame, enterIpodSelection, moveIpodSelection, stepIpodDetail } from './ipod-state.js?v=docs-1';
+import { renderIpodScreen } from './screen.js?v=docs-1';
 import { createYouTubePlayer } from './youtube-player.js';
 import { connectIpodMediaSession } from './media-session.js';
 import { consumeAngularMovement, getAngularDelta } from './wheel-geometry.js';
@@ -428,6 +428,21 @@ export function mountIpod(root = document.querySelector('[data-ipod]'), { onLoad
     return currentIndex;
   };
 
+  // Links between documents open inside the player.
+  screen.addEventListener('click', (event) => {
+    const docLink = event.target.closest('[data-doc-link]');
+    if (!docLink) return;
+    event.preventDefault();
+    const docs = stateForScreen(menu, 'docs');
+    if (!docs) return;
+    const frame = currentIpodFrame(docs);
+    const selectedIndex = frame.screen.items.findIndex((item) => item.id === docLink.dataset.docLink);
+    if (selectedIndex < 0) return;
+    state = enterIpodSelection({ stack: [...docs.stack.slice(0, -1), { ...frame, selectedIndex }] });
+    presentation = 'now-playing';
+    render();
+  });
+
   wheel.addEventListener('pointerdown', (event) => {
     if (event.target.closest('button') || (event.pointerType === 'mouse' && event.button !== 0)) return;
     activePointer = event.pointerId;
@@ -435,7 +450,7 @@ export function mountIpod(root = document.querySelector('[data-ipod]'), { onLoad
     accumulatedAngle = 0;
     const currentScreen = currentIpodFrame(state).screen;
     const detail = screen.querySelector('[data-screen-detail]');
-    activeNoticeParagraph = currentScreen.isDetail && currentScreen.detailKind === 'notice' && detail
+    activeNoticeParagraph = currentScreen.isDetail && ['notice', 'doc'].includes(currentScreen.detailKind) && detail
       ? noticeParagraphAtScrollTop(detail)
       : -1;
     wheel.setPointerCapture(event.pointerId);
@@ -447,7 +462,7 @@ export function mountIpod(root = document.querySelector('[data-ipod]'), { onLoad
     const delta = getAngularDelta(nextAngle, previousAngle);
     previousAngle = nextAngle;
     const currentScreen = currentIpodFrame(state).screen;
-    if (currentScreen.isDetail && currentScreen.detailKind === 'notice') {
+    if (currentScreen.isDetail && ['notice', 'doc'].includes(currentScreen.detailKind)) {
       const detail = screen.querySelector('[data-screen-detail]');
       if (detail && !detail.hidden) {
         detail.scrollTop += delta * 2;

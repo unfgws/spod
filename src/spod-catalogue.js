@@ -1,3 +1,5 @@
+import { SPOD_DOCS } from './docs.js';
+
 const textKey = (value) => String(value ?? '').trim().normalize('NFKC').toLocaleLowerCase('en');
 const cleanText = (value) => typeof value === 'string' && value.trim() ? value.trim() : '';
 
@@ -259,11 +261,17 @@ And yeah, other than bugs I am open for any suggestion regd. aesthetics/theme.`,
       { id: 'settings-info', label: 'Info', screen: infoScreen },
     ],
   };
+  const docsScreen = {
+    id: 'docs',
+    title: 'Docs',
+    items: SPOD_DOCS.map(({ id, label, file }) => ({ id, label, detail: '', detailKind: 'doc', docFile: file })),
+  };
   return {
     id: 'main',
     title: 'sPod',
     items: [
       { id: 'music', label: 'Music', screen: musicScreen },
+      { id: 'docs', label: 'Docs', screen: docsScreen },
       { id: 'settings', label: 'Settings', screen: settingsScreen },
     ],
   };

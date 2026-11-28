@@ -1,4 +1,5 @@
 import { currentIpodFrame } from './ipod-state.js';
+import { renderSpodDoc } from './docs.js';
 
 function formatTime(seconds) {
   if (!Number.isFinite(seconds) || seconds < 0) return '0:00';
@@ -77,7 +78,10 @@ export function renderIpodScreen(state, screenElement, {
   list.replaceChildren();
   detail.hidden = !showDetails;
   detail.dataset.kind = screen.detailKind ?? '';
-  if (screen.detailKind === 'notice' && screen.detailTitle) {
+  if (screen.detailKind !== 'doc') delete detail.dataset.docFile;
+  if (screen.detailKind === 'doc') {
+    renderSpodDoc(detail, screen.docFile);
+  } else if (screen.detailKind === 'notice' && screen.detailTitle) {
     const noticeTitle = document.createElement('strong');
     noticeTitle.className = 'ipod-screen__notice-title';
     noticeTitle.textContent = screen.detailTitle;

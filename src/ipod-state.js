@@ -35,6 +35,7 @@ export function enterIpodSelection(state) {
           detailKind: item.detailKind,
           detailTitle: item.detailTitle,
           catalogueTrackId: item.catalogueTrackId,
+          docFile: item.docFile,
           isDetail: true,
           items: [],
         },
